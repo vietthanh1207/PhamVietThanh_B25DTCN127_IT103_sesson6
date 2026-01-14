@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      * {
+        box-sizing: border-box;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+      .card {
+        border: 1px solid;
+        border-radius: 10px;
+        width: 400px;
+        height: 230px;
+        padding: 15px;
+        position: relative;
+      }
+      .status {
+        position: absolute;
+        display: inline-block;
+        font-size: small;
+        color: rgb(170, 72, 2);
+        right: 15px;
+        background-color: rgb(245, 185, 143);
+        padding: 2.5px;
+        padding-left: 10px;
+        padding-right: 10px;
+        border-radius: 10px;
+      }
+      .p {
+        font-size: 14px;
+        line-height: 5px;
+      }
+      .p2 {
+        font-size: 12px;
+        line-height: 10px;
+        color: gray;
+      }
+      input[type="range"] {
+        background-color: lawngreen;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <div class="status">ĐANG ĐIỀU TRỊ</div>
+      <h3>Niềng răng chỉnh nha</h3>
+      <p class="p">Bác sĩ <strong>:BS. Nguyễn Minh Tâm</strong></p>
+      <p class="p">Chi phí <strong>:25.000.000 đ</strong></p>
+      <p class="strong">
+        <strong> Tiến trình điều trị </strong>
+      </p>
+      <form action="">
+        <input type="range" value="75" />
+      </form>
+      <p class="p2">Bắt đầu: 10/03/2025</p>
+      <p class="p2">Dự kiến hoàn thành: 10/03/2026</p>
+    </div>
+  </body>
+</html>
